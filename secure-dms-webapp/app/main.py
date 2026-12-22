@@ -197,7 +197,7 @@ def document_grants(doc_id: str, request: Request, sess=Depends(current_session)
     return services.list_grants(conn, sess, doc_id, ip=ip_of(request))
 
 
-# ------------------------------------------------------------------ administration (no content access)
+# administration (no content access)
 @app.get("/admin/users", tags=["admin"])
 def admin_users(request: Request, sess=Depends(current_session), conn=Depends(get_db)):
     return services.admin_users(conn, sess, ip=ip_of(request))
