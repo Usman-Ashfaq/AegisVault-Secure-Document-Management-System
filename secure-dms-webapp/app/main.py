@@ -111,6 +111,7 @@ class PasswordChange(BaseModel):
 
 
 #  authentication
+#getting register page
 @app.post("/auth/register", status_code=201, tags=["auth"])
 def register(body: Credentials, request: Request, conn=Depends(get_db)):
     """Self-registration always creates a normal 'user'. Admins are created only via scripts/create_admin.py."""
