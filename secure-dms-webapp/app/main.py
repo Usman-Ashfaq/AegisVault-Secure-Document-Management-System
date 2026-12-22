@@ -182,7 +182,7 @@ def verify_document(doc_id: str, request: Request, sess=Depends(current_session)
     return services.verify_document(conn, sess, doc_id, ip=ip_of(request))
 
 
-# sharing
+# sharing document
 @app.post("/documents/{doc_id}/share", tags=["sharing"])
 def share_document(doc_id: str, body: ShareRequest, request: Request, sess=Depends(current_session), conn=Depends(get_db)):
     return services.share(conn, sess, doc_id, body.username, body.role, body.expires_in_hours, ip=ip_of(request))
