@@ -45,7 +45,7 @@ def serve_frontend():
 
 
 
-# ------------------------------------------------------------------ plumbing
+#  plumbing
 @app.exception_handler(ServiceError)
 async def service_error_handler(request: Request, exc: ServiceError):
     headers = {"WWW-Authenticate": "Bearer"} if exc.status == 401 else None
