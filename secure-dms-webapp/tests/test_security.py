@@ -23,6 +23,6 @@ def _make(fn):
 
 for _fn in sc.SCENARIOS:
     setattr(SecurityScenarios, f"test_{_fn.__name__}", _make(_fn))
-
+#running main program
 if __name__ == "__main__":
     unittest.main()
