@@ -118,7 +118,7 @@ def s1_unauthorized_access(env: Env) -> Result:
     return r
 
 
-# ============================================================== scenario 2
+#  scenario 2
 def s2_identifier_manipulation(env: Env) -> Result:
     r = Result("2. Identifier manipulation (IDOR)",
                "mallory edits the document identifier in requests (guessing, tweaking, sequential ids, traversal strings, case changes).",
