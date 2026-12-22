@@ -9,13 +9,11 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional
 from urllib.parse import quote
-
 from fastapi import Depends, FastAPI, File, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, Field
-
 from . import config, db, services
 from .errors import ServiceError
 
@@ -31,7 +29,7 @@ async def lifespan(app: FastAPI):
         conn.close()
     yield
 
-
+#using fast api
 app = FastAPI(title="Secure Document Management System", version="1.0.0", lifespan=lifespan,
               description="CS3002 Information Security project. AES-256-GCM + RSA-OAEP + SHA-256 + DSA.")
 bearer = HTTPBearer(auto_error=False)
