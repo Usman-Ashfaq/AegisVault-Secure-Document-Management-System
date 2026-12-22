@@ -85,7 +85,7 @@ def attempt(fn, *a, **kw):
         return e.status, e.detail
 
 
-# ============================================================== scenario 1
+# scenario 1
 def s1_unauthorized_access(env: Env) -> Result:
     r = Result("1. Unauthorized document access",
                "A valid but unauthorised user (mallory) tries to read, modify, delete or share alice's confidential document.",
