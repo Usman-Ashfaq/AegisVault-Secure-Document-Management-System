@@ -315,7 +315,7 @@ def s5_privilege_misuse(env: Env) -> Result:
     return r
 
 
-# ============================================================== scenario 6
+# scenario 6
 def s6_revocation(env: Env) -> Result:
     r = Result("6. Permission revocation",
                "A user whose access was revoked (or expired) tries to keep reading; also what a malicious ex-recipient may have kept.",
@@ -374,7 +374,7 @@ def s6_revocation(env: Env) -> Result:
     return r
 
 
-# ============================================================== scenario 7
+# scenario 7
 def s7_audit_tampering(env: Env) -> Result:
     r = Result("7. Audit tampering",
                "Someone alters or removes audit records to hide actions.",
