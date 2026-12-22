@@ -144,7 +144,7 @@ def my_audit(limit: int = 100, sess=Depends(current_session), conn=Depends(get_d
     return services.my_audit(conn, sess, limit)
 
 
-# ------------------------------------------------------------------ documents
+#  documents
 @app.post("/documents", status_code=201, tags=["documents"])
 def upload_document(request: Request, file: UploadFile = File(...), sess=Depends(current_session), conn=Depends(get_db)):
     return services.upload(conn, sess, file.filename, read_upload(file), ip=ip_of(request))
