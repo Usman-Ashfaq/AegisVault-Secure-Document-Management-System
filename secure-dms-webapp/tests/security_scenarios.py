@@ -154,7 +154,7 @@ def s2_identifier_manipulation(env: Env) -> Result:
     return r
 
 
-# ============================================================== scenario 3
+# scenario 3
 def s3_storage_exposure(env: Env) -> Result:
     r = Result("3. Storage exposure",
                "An attacker (or a curious DB/storage administrator) copies the database file and the blob directory.",
