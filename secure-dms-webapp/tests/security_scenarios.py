@@ -207,7 +207,7 @@ def s3_storage_exposure(env: Env) -> Result:
     return r
 
 
-# ============================================================== scenario 4
+#  scenario 4
 def s4_document_modification(env: Env) -> Result:
     r = Result("4. Document modification outside the application",
                "An attacker with file-system / database write access modifies, swaps or rolls back stored data.",
