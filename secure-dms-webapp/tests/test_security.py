@@ -4,7 +4,7 @@ import unittest
 
 from tests import security_scenarios as sc
 
-
+#class for diff sec scenerios
 class SecurityScenarios(unittest.TestCase):
     def _run(self, fn):
         env = sc.Env()
