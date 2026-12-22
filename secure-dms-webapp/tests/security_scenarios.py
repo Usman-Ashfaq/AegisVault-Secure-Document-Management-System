@@ -437,7 +437,7 @@ def s7_audit_tampering(env: Env) -> Result:
     return r
 
 
-# ============================================================== functional checks
+#  functional checks
 def functional_checks(env: Env) -> Result:
     r = Result("Appendix. Functional & authentication checks",
                "Regression checks for the baseline features (not one of the seven required scenarios).",
