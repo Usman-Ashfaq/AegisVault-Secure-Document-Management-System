@@ -271,7 +271,7 @@ def s4_document_modification(env: Env) -> Result:
     return r
 
 
-# ============================================================== scenario 5
+#scenario 5
 def s5_privilege_misuse(env: Env) -> Result:
     r = Result("5. Privilege misuse",
                "Users attempt operations beyond their role: viewer editing/sharing, normal user using admin functions, admin reading content.",
