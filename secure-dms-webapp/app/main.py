@@ -232,5 +232,5 @@ def admin_verify_audit(request: Request, sess=Depends(current_session), conn=Dep
 @app.get("/admin/integrity-scan", tags=["admin"])
 def admin_integrity_scan(request: Request, sess=Depends(current_session), conn=Depends(get_db)):
     return services.admin_integrity_scan(conn, sess, ip=ip_of(request))
-
+#commnd to run program
 #uvicorn app.main:app --reload --port 8000
