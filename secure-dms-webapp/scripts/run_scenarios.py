@@ -15,4 +15,4 @@ if __name__ == "__main__":
     out.write_text(report, encoding="utf-8")
     print(report)     #printing report
     print(f"\nReport written to {out}")
-    sys.exit(0 if all(r.passed for r in results) else 1)
+    sys.exit(0 if all(r.passed for r in results) else 1)  #exit condition check
