@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app import config, db, services  # noqa: E402
 from app.errors import ServiceError  # noqa: E402
 
-
+#main function
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--username", default="admin")
