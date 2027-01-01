@@ -13,6 +13,6 @@ if __name__ == "__main__":
     out = ROOT / "evidence" / "SECURITY_TEST_REPORT.md"
     out.parent.mkdir(exist_ok=True)
     out.write_text(report, encoding="utf-8")
-    print(report)
+    print(report)     #printing report
     print(f"\nReport written to {out}")
     sys.exit(0 if all(r.passed for r in results) else 1)
