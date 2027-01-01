@@ -18,7 +18,7 @@ def main():
     ap.add_argument("--username", default="admin")   #passing default uername as admin
     ap.add_argument("--password", help="omit to be prompted (recommended)")
     args = ap.parse_args()
-    pw = args.password or getpass.getpass("Admin password: ")
+    pw = args.password or getpass.getpass("Admin password: ")   #getting admin passsword
     config.init()
     db.init_db()
     conn = db.connect()
