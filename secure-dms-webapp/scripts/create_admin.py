@@ -26,7 +26,7 @@ def main():
     try:
         print(services.register(conn, args.username, pw, role="admin"))
     except ServiceError as e:
-        sys.exit(f"Error: {e.detail}")
+        sys.exit(f"Error: {e.detail}") #exiting if error occured
     finally:
         conn.close()
 
