@@ -58,7 +58,7 @@ class Env:
         for u in ("admin", "alice", "bob", "mallory"):
             self.s[u] = self.login(u)
         self.doc = services.upload(self.conn, self.s["alice"], DOC_NAME, DOC_BODY, ip="10.0.0.1")["id"]
-
+#LOGIN FUNCTION
     def login(self, user):
         tok = services.login(self.conn, user, PW, ip="10.0.0.9")["access_token"]
         return services.authenticate(self.conn, tok)
