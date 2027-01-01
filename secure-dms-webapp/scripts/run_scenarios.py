@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from tests.security_scenarios import render_markdown, run_all  # noqa: E402
-
+#running main scenerio
 if __name__ == "__main__":
     results = run_all()
     report = render_markdown(results)
