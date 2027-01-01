@@ -7,7 +7,7 @@ standard library + `cryptography`.
 
 Run:  python scripts/run_scenarios.py      (writes evidence/SECURITY_TEST_REPORT.md)
 """
-#importing necessary libraries
+#importing necessary things
 from __future__ import annotations
 
 import os
