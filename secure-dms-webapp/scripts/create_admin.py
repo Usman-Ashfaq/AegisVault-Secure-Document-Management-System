@@ -22,7 +22,7 @@ def main():
     config.init()
     db.init_db()
     conn = db.connect()
-    #catching error
+    #error
     try:
         print(services.register(conn, args.username, pw, role="admin"))
     except ServiceError as e:
