@@ -20,7 +20,7 @@ def main():
     args = ap.parse_args()
     pw = args.password or getpass.getpass("Admin password: ")   #getting admin passsword
     config.init()
-    db.init_db()
+    db.init_db()   #intializing database
     conn = db.connect()
     #exception handling
     try:
