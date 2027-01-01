@@ -8,7 +8,7 @@ sys.path.insert(0, str(ROOT))
 from tests.security_scenarios import render_markdown, run_all  # noqa: E402
 #running main scenerio
 if __name__ == "__main__":
-    results = run_all()
+    results = run_all()  #function that wil run all algorithms
     report = render_markdown(results)
     out = ROOT / "evidence" / "SECURITY_TEST_REPORT.md"
     out.parent.mkdir(exist_ok=True)
