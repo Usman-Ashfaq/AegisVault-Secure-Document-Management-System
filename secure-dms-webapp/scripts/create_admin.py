@@ -21,7 +21,7 @@ def main():
     pw = args.password or getpass.getpass("Admin password: ")   #getting admin passsword
     config.init() #setting up environment
     db.init_db()   #intializing database
-    conn = db.connect()
+    conn = db.connect()    #connect to databse
     #exception handling
     try:
         print(services.register(conn, args.username, pw, role="admin"))
