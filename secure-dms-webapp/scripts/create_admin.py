@@ -2,6 +2,7 @@
 
     python scripts/create_admin.py --username admin
 """
+#import necessary and required things
 import argparse
 import getpass
 import sys
