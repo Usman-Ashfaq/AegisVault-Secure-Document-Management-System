@@ -65,7 +65,7 @@ class Env:
 
     def blob(self, doc_id=None):
         return config.BLOB_DIR / f"{doc_id or self.doc}.bin"
-
+#function to audit
     def audit_rows(self, **flt):
         sql, args = "SELECT * FROM audit_log WHERE 1=1", []
         for k, v in flt.items():
