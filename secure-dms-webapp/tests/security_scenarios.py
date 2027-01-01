@@ -290,7 +290,7 @@ def s5_privilege_misuse(env: Env) -> Result:
            "viewer delete": attempt(services.delete, env.conn, b, d),
            "viewer list_grants": attempt(services.list_grants, env.conn, b, d)}
     services.share(env.conn, a, d, "bob", "editor")
-    edit_ok = attempt(services.update, env.conn, b, d, DOC_BODY + b" [bob edit]")[0] == 200
+    edit_ok = attempt(services.update, env.conn, b, d, DOC_BODY + b" [bob edit]")[0] == 200       #diff fucntions
     res["editor delete"] = attempt(services.delete, env.conn, b, d)
     res["editor share"] = attempt(services.share, env.conn, b, d, "mallory", "viewer")
     res["grant owner role"] = attempt(services.share, env.conn, a, d, "bob", "owner")
