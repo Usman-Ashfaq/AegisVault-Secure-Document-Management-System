@@ -19,7 +19,7 @@ def main():
     ap.add_argument("--password", help="omit to be prompted (recommended)")
     args = ap.parse_args()
     pw = args.password or getpass.getpass("Admin password: ")   #getting admin passsword
-    config.init()
+    config.init() #setting up environment
     db.init_db()   #intializing database
     conn = db.connect()
     #exception handling
